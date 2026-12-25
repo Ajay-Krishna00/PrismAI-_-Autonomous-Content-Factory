@@ -1,6 +1,4 @@
-# Project Title
-
-PrismAI - Autonomous Content Factory
+# PrismAI - Autonomous Content Factory
 
 ## Live Demo
 
